@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient"
+    android:background="#FFF5F5"
     android:fillViewport="true">
 
     <LinearLayout
@@ -13,22 +13,22 @@
         android:padding="24dp"
         android:gravity="center">
 
-        <!-- 🍳 App Title -->
+        <!-- App Title -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="🍽️ Recipe HUB"
-            android:textSize="42sp"
+            android:textSize="38sp"
             android:textStyle="bold"
-            android:textColor="#FFFFFF"
-            android:shadowColor="#55000000"
+            android:textColor="#E23744"
+            android:shadowColor="#22000000"
             android:shadowDx="1"
             android:shadowDy="2"
-            android:shadowRadius="6"
+            android:shadowRadius="4"
             android:layout_marginBottom="50dp"
             android:gravity="center"/>
 
-        <!-- 📧 Email Input -->
+        <!-- Email Input -->
         <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -39,7 +39,7 @@
             app:boxCornerRadiusTopEnd="12dp"
             app:boxCornerRadiusBottomStart="12dp"
             app:boxCornerRadiusBottomEnd="12dp"
-            app:boxBackgroundColor="#FFFFFFFF"
+            app:boxBackgroundColor="#FFFFFF"
             app:hintEnabled="false"
             app:startIconDrawable="@drawable/ic_email">
 
@@ -48,14 +48,13 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="Email"
-                android:textColor="#000"
+                android:textColor="#1C1C1C"
                 android:textSize="16sp"
                 android:inputType="textEmailAddress"
                 android:paddingVertical="14dp"/>
         </com.google.android.material.textfield.TextInputLayout>
 
-
-        <!-- 🔒 Password Input with Eye Icon -->
+        <!-- Password Input -->
         <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -66,7 +65,7 @@
             app:boxCornerRadiusTopEnd="12dp"
             app:boxCornerRadiusBottomStart="12dp"
             app:boxCornerRadiusBottomEnd="12dp"
-            app:boxBackgroundColor="#FFFFFFFF"
+            app:boxBackgroundColor="#FFFFFF"
             app:hintEnabled="false"
             app:startIconDrawable="@drawable/ic_lock">
 
@@ -75,14 +74,13 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="Password"
-                android:textColor="#000"
+                android:textColor="#1C1C1C"
                 android:textSize="16sp"
                 android:inputType="textPassword"
                 android:paddingVertical="14dp"/>
         </com.google.android.material.textfield.TextInputLayout>
 
-
-        <!-- 🔑 Login Button -->
+        <!-- Login Button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/loginBtn"
             android:layout_width="match_parent"
@@ -90,11 +88,11 @@
             android:text="Login"
             android:textAllCaps="false"
             android:textSize="18sp"
-            android:textColor="#FFF"
+            android:textColor="#FFFFFF"
             android:layout_marginBottom="16dp"
             android:paddingVertical="14dp"
             app:cornerRadius="14dp"
-            app:backgroundTint="@color/purple_200"
+            app:backgroundTint="#E23744"
             app:elevation="6dp"/>
 
         <!-- Forgot Password -->
@@ -103,21 +101,21 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Forgot Password?"
-            android:textColor="#FFFFFF"
+            android:textColor="#E23744"
             android:textSize="16sp"
             android:layout_marginBottom="24dp"
             android:layout_gravity="end"
             android:clickable="true"
             android:focusable="true"/>
 
-        <!-- 🧑‍🍳 Signup Button -->
+        <!-- Signup Button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/signupBtn"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Create New Account"
             android:textAllCaps="false"
-            android:textColor="@color/purple_500"
+            android:textColor="#E23744"
             android:layout_marginBottom="30dp"
             android:paddingVertical="14dp"
             app:cornerRadius="14dp"
@@ -129,7 +127,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="✨ Cook. Share. Inspire."
-            android:textColor="#FFFFFF"
+            android:textColor="#E23744"
             android:textSize="20sp"
             android:layout_marginTop="20dp"
             android:gravity="center"/>
