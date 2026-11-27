@@ -1,0 +1,12 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">RecipeHub</string>
+
+    <!-- Recipe Categories -->
+    <string-array name="recipe_categories">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dessert</item>
+        <item>Snacks</item>
+    </string-array>
+</resources>

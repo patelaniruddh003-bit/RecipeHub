@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8"
+    tools:context=".activities.HomeActivity">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="60dp"> 
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_gradient"
+            android:paddingVertical="18dp"
+            android:paddingHorizontal="20dp"
+            android:elevation="6dp">
+
+            <TextView
+                android:id="@+id/tvHeaderTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍽️ Recipe HUB"
+                android:textColor="@android:color/white"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/profileIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/ic_baseline_person_24"
+                app:tint="@android:color/white"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="6dp"
+                android:contentDescription="Profile" />
+        </RelativeLayout>
+
+        <!-- 🔍 Search + Toggle + Category Section -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true"
+            android:background="@android:color/white"
+            android:elevation="3dp"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- 🔍 Search Bar -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="4dp"
+                    android:layout_marginBottom="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="10dp">
+
+                        <ImageView
+                            android:id="@+id/searchIcon"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_baseline_search_24"
+                            app:tint="@color/gray"
+                            android:layout_marginEnd="8dp" />
+
+                        <EditText
+                            android:id="@+id/searchEditText"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="Search delicious recipes..."
+                            android:textColor="@android:color/black"
+                            android:textColorHint="@color/gray"
+                            android:background="@android:color/transparent"
+                            android:padding="6dp"
+                            android:inputType="text" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- 🔁 Toggle Buttons -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="10dp">
+
+                    <ToggleButton
+                        android:id="@+id/toggleAllRecipes"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textOn="📜 All Recipes"
+                        android:textOff="📜 All Recipes"
+                        android:checked="true"
+                        android:textColor="@android:color/white"
+                        android:paddingVertical="8dp"
+                        android:background="@drawable/bg_toggle_selector"
+                        android:layout_marginEnd="8dp" />
+
+                    <ToggleButton
+                        android:id="@+id/toggleMyRecipes"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textOn="👨‍🍳 My Recipes"
+                        android:textOff="👨‍🍳 My Recipes"
+                        android:textColor="@android:color/white"
+                        android:paddingVertical="8dp"
+                        android:background="@drawable/bg_toggle_selector"
+                        android:layout_marginEnd="8dp" />
+
+                    <ToggleButton
+                        android:id="@+id/toggleFavorites"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textOn="❤️ Favorites"
+                        android:textOff="❤️ Favorites"
+                        android:textColor="@android:color/white"
+                        android:paddingVertical="8dp"
+                        android:background="@drawable/bg_toggle_selector" />
+                </LinearLayout>
+
+
+
+                <!-- 🍳 Category Bar -->
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="8dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/btnAll"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="All 🍱"
+                            android:gravity="center"
+                            android:layout_marginEnd="8dp"
+                            android:textColor="@android:color/white"
+                            android:background="@drawable/bg_category_selector"
+                            android:paddingHorizontal="20dp"
+                            android:paddingVertical="10dp"/>
+
+                        <TextView
+                            android:id="@+id/btnBreakfast"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Breakfast 🍳"
+                            android:gravity="center"
+                            android:layout_marginEnd="8dp"
+                            android:textColor="@android:color/white"
+                            android:background="@drawable/bg_category_selector"
+                            android:paddingHorizontal="20dp"
+                            android:paddingVertical="10dp"/>
+
+                        <TextView
+                            android:id="@+id/btnLunch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Lunch 🍛"
+                            android:gravity="center"
+                            android:layout_marginEnd="8dp"
+                            android:textColor="@android:color/white"
+                            android:background="@drawable/bg_category_selector"
+                            android:paddingHorizontal="20dp"
+                            android:paddingVertical="10dp"/>
+
+                        <TextView
+                            android:id="@+id/btnDessert"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Dessert 🍰"
+                            android:gravity="center"
+                            android:layout_marginEnd="8dp"
+                            android:textColor="@android:color/white"
+                            android:background="@drawable/bg_category_selector"
+                            android:paddingHorizontal="20dp"
+                            android:paddingVertical="10dp"/>
+
+                        <TextView
+                            android:id="@+id/btnSnacks"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Snacks 🍟"
+                            android:gravity="center"
+                            android:layout_marginEnd="8dp"
+                            android:textColor="@android:color/white"
+                            android:background="@drawable/bg_category_selector"
+                            android:paddingHorizontal="20dp"
+                            android:paddingVertical="10dp"/>
+
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+
+                <!-- 🧾 Recipe List -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"
+                    android:scrollbars="vertical"
+                    tools:listitem="@layout/item_recipe" />
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- ➕ Floating Recipe FAB -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginBottom="65dp"
+        android:layout_marginRight="40dp"
+        android:src="@drawable/ic_baseline_add_24"
+        app:backgroundTint="@color/red_primary"
+        app:tint="@android:color/white"
+        app:elevation="8dp"
+        app:pressedTranslationZ="12dp"
+        android:contentDescription="Add Recipe" />
+
+    <!-- 🦶 Footer -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="0dp"
+        android:text="© 2026 RecipeHUB "
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:padding="20dp"
+        android:background="@drawable/bg_header_gradient" />
+
+</FrameLayout>

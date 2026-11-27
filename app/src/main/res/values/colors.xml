@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Zomato Inspired RecipeHub Colors -->
+
+    <color name="purple_200">#FF8A8A</color>
+    <color name="purple_500">#E23744</color>
+    <color name="purple_700">#CB202D</color>
+
+    <color name="teal_200">#FFCDD2</color>
+    <color name="teal_700">#E23744</color>
+
+    <color name="purple_100">#FFF0F0</color>
+    <color name="orange">#FF7043</color>
+    <color name="main">#E23744</color>
+    <color name="main1">#CB202D</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1C1C1C</color>
+    <color name="gray">#757575</color>
+
+    <color name="red_light">#FFF0F0</color>
+    <color name="red_primary">#E23744</color>
+    <color name="red_dark">#CB202D</color>
+    <color name="background">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#1C1C1C</color>
+    <color name="text_secondary">#696969</color>
+
+</resources>

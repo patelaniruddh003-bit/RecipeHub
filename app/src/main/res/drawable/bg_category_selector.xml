@@ -1,0 +1,42 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Selected (same as checked toggle) -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/purple_700" />
+            <corners android:radius="18dp" />
+            <padding
+                android:left="22dp"
+                android:top="10dp"
+                android:right="22dp"
+                android:bottom="10dp" />
+        </shape>
+    </item>
+
+    <!-- Pressed effect (same as toggle press) -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/purple_500" />
+            <corners android:radius="18dp" />
+            <padding
+                android:left="22dp"
+                android:top="10dp"
+                android:right="22dp"
+                android:bottom="10dp" />
+        </shape>
+    </item>
+
+    <!-- Default state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/purple_200" />
+            <corners android:radius="18dp" />
+            <padding
+                android:left="22dp"
+                android:top="10dp"
+                android:right="22dp"
+                android:bottom="10dp" />
+        </shape>
+    </item>
+
+</selector>
